@@ -1,0 +1,873 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>99中文_99中文在线阅读平台_99中文网免费小说推荐</title>
+<meta name="description" content="99中文品牌官网，提供99中文在线书城、99中文网免费小说与正版阅读服务，覆盖都市、玄幻、悬疑等海量长篇小说，支持多端同步。">
+<meta name="keywords" content="99中文,99中文网,免费小说,在线阅读,书城">
+<meta name="author" content="99中文文库">
+<link rel="canonical" href="https://www.99zhongwen.example/">
+<meta property="og:title" content="99中文_99中文在线阅读平台_99中文网免费小说推荐">
+<meta property="og:description" content="99中文品牌官网，提供99中文在线书城、99中文网免费小说与正版阅读服务，覆盖都市、玄幻、悬疑等海量长篇小说。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#0f6f8c;
+  --brand-dark:#0a4e64;
+  --brand-soft:#e3f2f6;
+  --accent:#e0762f;
+  --accent-soft:#fdeee2;
+  --ink:#1b2b33;
+  --ink-soft:#4d626c;
+  --line:#d5e2e7;
+  --bg:#f6fafb;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 8px 26px rgba(15,111,140,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover,a:focus-visible{color:var(--accent);text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:min(1160px,92vw);margin:0 auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:.6rem;top:.6rem}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.25rem;letter-spacing:.5px}
+.logo .mark{
+  width:2.1rem;height:2.1rem;border-radius:10px;display:grid;place-items:center;
+  background:linear-gradient(135deg,var(--brand),#38a3c4);color:#fff;font-size:.95rem;
+}
+.logo span{color:var(--brand-dark)}
+nav.mainnav ul{list-style:none;display:flex;gap:1.4rem;margin:0;padding:0;font-size:.95rem}
+nav.mainnav a{color:var(--ink-soft);font-weight:600;padding:.25rem 0}
+nav.mainnav a:hover,nav.mainnav a.active{color:var(--brand-dark);border-bottom:2px solid var(--accent);text-decoration:none}
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:#fff;border-radius:10px;
+  padding:.45rem .7rem;font-size:1rem;cursor:pointer;color:var(--ink);
+}
+.header-actions{display:flex;align-items:center;gap:.6rem}
+.searchbox{display:flex;align-items:center;gap:.4rem;border:1px solid var(--line);border-radius:999px;padding:.3rem .5rem .3rem .8rem;background:#fff}
+.searchbox input{border:0;outline:0;width:9.5rem;font-size:.9rem;background:transparent;color:var(--ink)}
+.searchbox button{
+  border:0;background:var(--brand);color:#fff;border-radius:999px;padding:.35rem .85rem;font-size:.85rem;cursor:pointer;
+}
+.searchbox button:hover{background:var(--brand-dark)}
+.result-note{font-size:.85rem;color:var(--brand-dark);background:var(--brand-soft);border-radius:8px;padding:.35rem .7rem;margin-top:.5rem;display:none}
+
+/* hero */
+.hero{
+  background:linear-gradient(160deg,#eaf5f8 0%,#f7fbfc 55%,#fff7f1 100%);
+  padding:3.4rem 0 3rem;border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center}
+.eyebrow{display:inline-block;background:var(--accent-soft);color:#a44b12;font-weight:700;font-size:.82rem;padding:.3rem .8rem;border-radius:999px;letter-spacing:.5px}
+h1{font-size:clamp(1.8rem,3.4vw,2.7rem);line-height:1.35;margin:.9rem 0 .8rem}
+h1 em{font-style:normal;color:var(--brand)}
+.hero p.lead{color:var(--ink-soft);font-size:1.02rem;max-width:36rem}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;margin:1.5rem 0}
+.hero-stats div{min-width:6.2rem}
+.hero-stats strong{display:block;font-size:1.5rem;color:var(--brand-dark);line-height:1.2}
+.hero-stats span{font-size:.85rem;color:var(--ink-soft)}
+.hero-btns{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{
+  display:inline-block;border-radius:999px;padding:.68rem 1.4rem;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s ease,background .18s ease,box-shadow .18s ease;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 6px 18px rgba(15,111,140,.28)}
+.btn-primary:hover{background:var(--brand-dark);color:#fff;transform:translateY(-2px);text-decoration:none}
+.btn-ghost{background:#fff;color:var(--brand-dark);border-color:var(--line)}
+.btn-ghost:hover{background:var(--brand-soft);color:var(--brand-dark);text-decoration:none;transform:translateY(-2px)}
+.hero-visual{
+  background:#fff;border-radius:20px;box-shadow:var(--shadow);padding:1rem;border:1px solid var(--line);
+}
+.hero-visual img{border-radius:14px;aspect-ratio:16/11;object-fit:cover}
+.hero-visual figcaption{font-size:.82rem;color:var(--ink-soft);padding:.6rem .3rem .2rem;text-align:center}
+
+/* generic section */
+section{padding:3.2rem 0}
+.section-head{max-width:46rem;margin-bottom:1.8rem}
+.section-head h2{font-size:clamp(1.35rem,2.4vw,1.85rem);margin:.2rem 0 .5rem;line-height:1.4}
+.section-head p{color:var(--ink-soft);margin:0}
+.section-tag{color:var(--accent);font-weight:700;font-size:.85rem;letter-spacing:1px}
+
+/* cards grid */
+.grid{display:grid;gap:1.2rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-4{grid-template-columns:repeat(4,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem 1.25rem;
+  transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#b9d7e0}
+.card h3{font-size:1.08rem;margin:.2rem 0 .45rem}
+.card p{margin:0;color:var(--ink-soft);font-size:.93rem}
+.card .tagline{font-size:.76rem;font-weight:700;color:var(--brand);letter-spacing:.5px;text-transform:uppercase}
+.card .meta{margin-top:auto;padding-top:.9rem;font-size:.82rem;color:#6a7f88;display:flex;justify-content:space-between;gap:.5rem}
+
+/* filters */
+.filter-row{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.4rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);border-radius:999px;
+  padding:.38rem 1rem;font-size:.88rem;cursor:pointer;font-weight:600;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+
+/* book cards */
+.book-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;transition:transform .2s ease,box-shadow .2s ease}
+.book-card:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.book-cover{aspect-ratio:3/4;width:100%;object-fit:cover}
+.book-body{padding:1rem;display:flex;flex-direction:column;gap:.45rem;flex:1}
+.book-body h3{font-size:1.02rem;margin:0}
+.book-body .cat{font-size:.76rem;color:var(--accent);font-weight:700}
+.book-body p{margin:0;font-size:.88rem;color:var(--ink-soft)}
+.book-foot{display:flex;align-items:center;justify-content:space-between;gap:.5rem;margin-top:auto;padding-top:.7rem}
+.like-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.3rem .7rem;font-size:.82rem;cursor:pointer;color:var(--ink-soft);
+  display:inline-flex;align-items:center;gap:.3rem;
+}
+.like-btn:hover{border-color:var(--accent);color:#a44b12}
+.like-btn.liked{background:var(--accent-soft);border-color:#e9b891;color:#a44b12;font-weight:700}
+.fav-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.3rem .7rem;font-size:.82rem;cursor:pointer;color:var(--ink-soft);
+}
+.fav-btn:hover{border-color:var(--brand);color:var(--brand-dark)}
+.fav-btn.faved{background:var(--brand-soft);border-color:#a9d3df;color:var(--brand-dark);font-weight:700}
+
+/* two column */
+.split{display:grid;grid-template-columns:1.05fr .95fr;gap:2rem;align-items:center}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover}
+.prose h3{font-size:1.15rem;margin:0 0 .5rem}
+.prose p{color:var(--ink-soft);margin:0 0 .9rem}
+.prose ul{margin:0 0 .9rem;padding-left:1.2rem;color:var(--ink-soft)}
+.prose li{margin-bottom:.4rem}
+
+/* timeline */
+.timeline{list-style:none;margin:0;padding:0;display:grid;gap:1rem}
+.timeline li{background:#fff;border:1px solid var(--line);border-left:4px solid var(--brand);border-radius:12px;padding:1rem 1.2rem}
+.timeline .date{font-weight:700;color:var(--brand-dark);font-size:.88rem}
+.timeline p{margin:.3rem 0 0;color:var(--ink-soft);font-size:.93rem}
+
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.7rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;border:0;background:#fff;padding:1rem 1.2rem;font-size:1rem;font-weight:700;color:var(--ink);
+  cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;font-family:inherit;
+}
+.faq-q:hover{background:var(--brand-soft)}
+.faq-q .icon{color:var(--brand);font-size:1.1rem;transition:transform .2s ease}
+.faq-item.open .faq-q .icon{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .28s ease;padding:0 1.2rem;color:var(--ink-soft);font-size:.94rem}
+.faq-item.open .faq-a{max-height:20rem;padding-bottom:1rem}
+
+/* CTA band */
+.cta-band{background:linear-gradient(135deg,var(--brand-dark),#12707f);color:#fff;border-radius:20px;padding:2.2rem 2rem;display:grid;grid-template-columns:1.2fr auto;gap:1.5rem;align-items:center}
+.cta-band h2{margin:.1rem 0 .5rem;color:#fff;font-size:1.5rem}
+.cta-band p{margin:0;color:#d8eef3;max-width:42rem}
+.cta-band .btn-ghost{background:#fff;color:var(--brand-dark);border-color:#fff}
+.cta-band .btn-ghost:hover{background:#e3f2f6}
+
+/* footer */
+footer{background:#0c2530;color:#c3d8de;padding:2.6rem 0 1.4rem;margin-top:2rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr repeat(3,1fr);gap:1.8rem}
+footer h4{color:#fff;font-size:.98rem;margin:0 0 .7rem;letter-spacing:.5px}
+footer ul{list-style:none;margin:0;padding:0;font-size:.9rem}
+footer li{margin-bottom:.45rem}
+footer a{color:#c3d8de}
+footer a:hover{color:#8fd6e6;text-decoration:underline}
+.footer-brand .logo{color:#fff}
+.footer-brand p{font-size:.9rem;color:#9fbcc5;margin:.7rem 0 0}
+.copyright{border-top:1px solid #1d3c48;margin-top:2rem;padding-top:1rem;font-size:.83rem;color:#8aa9b3;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between}
+
+/* toast + modal */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,120%);
+  background:var(--ink);color:#fff;padding:.6rem 1.1rem;border-radius:999px;font-size:.9rem;
+  box-shadow:0 10px 26px rgba(0,0,0,.25);opacity:0;transition:transform .3s ease,opacity .3s ease;z-index:80;pointer-events:none;
+}
+.toast.show{transform:translate(-50%,0);opacity:1}
+.modal-backdrop{
+  position:fixed;inset:0;background:rgba(10,42,52,.55);display:none;place-items:center;z-index:90;padding:1rem;
+}
+.modal-backdrop.show{display:grid}
+.modal{
+  background:#fff;border-radius:16px;max-width:32rem;width:100%;padding:1.5rem;box-shadow:0 24px 60px rgba(0,0,0,.3);
+}
+.modal h3{margin:.2rem 0 .7rem;font-size:1.15rem}
+.modal p{color:var(--ink-soft);font-size:.94rem;margin:0 0 1rem}
+.modal .modal-actions{display:flex;gap:.6rem;justify-content:flex-end}
+.modal label{display:block;font-size:.86rem;color:var(--ink-soft);margin:.6rem 0 .25rem}
+.modal input,.modal textarea{width:100%;border:1px solid var(--line);border-radius:10px;padding:.55rem .7rem;font-size:.92rem;font-family:inherit;color:var(--ink)}
+.top-btn{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:2.9rem;height:2.9rem;border-radius:50%;border:0;background:var(--brand);color:#fff;
+  font-size:1.1rem;cursor:pointer;box-shadow:0 8px 20px rgba(15,111,140,.35);opacity:0;visibility:hidden;transition:opacity .25s ease;z-index:60;
+}
+.top-btn.show{opacity:1;visibility:visible}
+.top-btn:hover{background:var(--brand-dark)}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.6rem}
+  .grid-4{grid-template-columns:repeat(2,1fr)}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .split{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:repeat(2,1fr)}
+  .cta-band{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  section{padding:2.4rem 0}
+  .nav-toggle{display:inline-block}
+  nav.mainnav{
+    display:none;width:100%;border-top:1px solid var(--line);margin-top:.6rem;
+  }
+  nav.mainnav.open{display:block}
+  nav.mainnav ul{flex-direction:column;gap:.2rem;padding:.6rem 0}
+  nav.mainnav a{display:block;padding:.6rem .2rem;border-bottom:1px dashed var(--line)}
+  nav.mainnav a:hover{border-bottom:1px dashed var(--line)}
+  .header-bar{flex-wrap:wrap}
+  .header-actions{width:100%;order:3;justify-content:space-between}
+  .searchbox{flex:1}
+  .searchbox input{width:100%}
+  .grid-3,.grid-4{grid-template-columns:1fr}
+  .hero{padding:2.2rem 0}
+  .hero-stats{gap:1rem}
+  .cta-band{padding:1.6rem 1.2rem}
+  .footer-grid{grid-template-columns:1fr}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"99中文",
+  "alternateName":"99中文网",
+  "url":"https://www.99zhongwen.example/",
+  "description":"99中文品牌官网，提供99中文在线阅读、免费小说与正版书城服务。",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.99zhongwen.example/search?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"99中文",
+  "url":"https://www.99zhongwen.example/",
+  "logo":"https://www.99zhongwen.example/logo.png",
+  "description":"99中文是面向中文读者的在线阅读平台，聚合都市、玄幻、悬疑、历史等长篇小说资源。",
+  "foundingDate":"2016-09-09",
+  "sameAs":["https://weibo.com/99zhongwen","https://www.douyin.com/99zhongwen"]
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-bar">
+    <div class="logo"><span class="mark">99</span><span>中文</span></div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainnav">☰ 菜单</button>
+    <nav class="mainnav" id="mainnav" aria-label="主导航">
+      <ul>
+        <li><a href="#brand">品牌介绍</a></li>
+        <li><a href="#books">书城精选</a></li>
+        <li><a href="#features">阅读体验</a></li>
+        <li><a href="#channels">内容频道</a></li>
+        <li><a href="#news">动态资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <div class="header-actions">
+      <div class="searchbox">
+        <input type="search" id="siteSearch" placeholder="搜索书名或频道" aria-label="站内搜索">
+        <button type="button" id="searchBtn">搜索</button>
+      </div>
+    </div>
+  </div>
+  <div class="wrap"><p class="result-note" id="resultNote"></p></div>
+</header>
+
+<main id="main">
+  <section class="hero" id="brand">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">99中文 · 在线阅读品牌</span>
+        <h1>把好故事装进每一次翻页，<em>99中文</em>陪你读完整本</h1>
+        <p class="lead">99中文是一个面向中文读者的在线阅读平台。我们以正版授权和稳定连载为核心，把都市、玄幻、悬疑、历史、科幻等类型的长篇作品整理成清晰的频道，让读者在手机、平板与电脑之间无缝接续阅读，也让每一位签约作者的作品被更多人认真读完。</p>
+        <div class="hero-stats">
+          <div><strong>12,000+</strong><span>在架长篇小说</span></div>
+          <div><strong>860万</strong><span>注册读者群体</span></div>
+          <div><strong>9年</strong><span>持续运营经验</span></div>
+          <div><strong>0.8秒</strong><span>平均章节加载</span></div>
+        </div>
+        <div class="hero-btns">
+          <a class="btn btn-primary" href="#books">开始浏览书城</a>
+          <a class="btn btn-ghost" href="#features">了解阅读体验</a>
+        </div>
+      </div>
+      <figure class="hero-visual">
+        <img loading="lazy" src="https://images.unsplash.com/photo-1512820790803-83ca734da794?auto=format&fit=crop&w=900&q=70" alt="99中文在线阅读平台展示的实体书与阅读桌面场景">
+        <figcaption>99中文书城精选：一本好书，值得被完整读完</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="books">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="section-tag">BOOKS</span>
+        <h2>99中文书城精选：按频道找书，按兴趣追更</h2>
+        <p>书城频道是99中文最常用的入口。每本书都标注了类型、连载状态与更新节奏，读者可以先按频道筛选，再用关键词快速定位，减少在目录里来回翻找的时间。</p>
+      </div>
+      <div class="filter-row" id="filterRow">
+        <button class="chip active" data-filter="all">全部频道</button>
+        <button class="chip" data-filter="都市">都市</button>
+        <button class="chip" data-filter="玄幻">玄幻</button>
+        <button class="chip" data-filter="悬疑">悬疑</button>
+        <button class="chip" data-filter="历史">历史</button>
+        <button class="chip" data-filter="科幻">科幻</button>
+      </div>
+      <div class="grid grid-4" id="bookGrid">
+        <article class="book-card" data-cat="都市">
+          <img class="book-cover" loading="lazy" src="https://images.unsplash.com/photo-1495446815901-a7297e633e8d?auto=format&fit=crop&w=520&q=70" alt="99中文都市频道小说《长街灯火》封面配图">
+          <div class="book-body">
+            <span class="cat">都市</span>
+            <h3>长街灯火</h3>
+            <p>1998年到2024年，一条老街与七户人家的生意起落，写尽小城人的体面与倔强。</p>
+            <div class="book-foot">
+              <button class="like-btn" type="button">♥ <span>1286</span></button>
+              <button class="fav-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="book-card" data-cat="玄幻">
+          <img class="book-cover" loading="lazy" src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=520&q=70" alt="99中文玄幻频道小说《星海铸骨》封面配图">
+          <div class="book-body">
+            <span class="cat">玄幻</span>
+            <h3>星海铸骨</h3>
+            <p>炼器少年以残破星核为炉，在十二重天域之间寻一条不属于任何宗门的活路。</p>
+            <div class="book-foot">
+              <button class="like-btn" type="button">♥ <span>2043</span></button>
+              <button class="fav-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="book-card" data-cat="悬疑">
+          <img class="book-cover" loading="lazy" src="https://images.unsplash.com/photo-1476275466078-4007374efbbe?auto=format&fit=crop&w=520&q=70" alt="99中文悬疑频道小说《第七次回声》封面配图">
+          <div class="book-body">
+            <span class="cat">悬疑</span>
+            <h3>第七次回声</h3>
+            <p>一份跨十年的旧档案，把实习法医推到唯一目击者的位置，每个答案都指向新的问题。</p>
+            <div class="book-foot">
+              <button class="like-btn" type="button">♥ <span>1672</span></button>
+              <button class="fav-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="book-card" data-cat="历史">
+          <img class="book-cover" loading="lazy" src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=520&q=70" alt="99中文历史频道小说《榷场风云》封面配图">
+          <div class="book-body">
+            <span class="cat">历史</span>
+            <h3>榷场风云</h3>
+            <p>边境榷场的小吏，用账本与盐引周旋三十载，写下一段少有人讲的边地经济史。</p>
+            <div class="book-foot">
+              <button class="like-btn" type="button">♥ <span>935</span></button>
+              <button class="fav-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="book-card" data-cat="科幻">
+          <img class="book-cover" loading="lazy" src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=520&q=70" alt="99中文科幻频道小说《低轨来信》封面配图">
+          <div class="book-body">
+            <span class="cat">科幻</span>
+            <h3>低轨来信</h3>
+            <p>地面站收到一组来自废弃卫星的延迟讯息，讯息里的语言属于三年后的自己。</p>
+            <div class="book-foot">
+              <button class="like-btn" type="button">♥ <span>1490</span></button>
+              <button class="fav-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="book-card" data-cat="都市">
+          <img class="book-cover" loading="lazy" src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=520&q=70" alt="99中文都市频道小说《地铁末班车》封面配图">
+          <div class="book-body">
+            <span class="cat">都市</span>
+            <h3>地铁末班车</h3>
+            <p>每晚十一点四十的同一节车厢，收集着城市里最愿意说真话的一群人。</p>
+            <div class="book-foot">
+              <button class="like-btn" type="button">♥ <span>1108</span></button>
+              <button class="fav-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="book-card" data-cat="玄幻">
+          <img class="book-cover" loading="lazy" src="https://images.unsplash.com/photo-1462331940025-496dfbfc7564?auto=format&fit=crop&w=520&q=70" alt="99中文玄幻频道小说《万象灯会》封面配图">
+          <div class="book-body">
+            <span class="cat">玄幻</span>
+            <h3>万象灯会</h3>
+            <p>每逢上元，人间灯火可照出妖物真身，守灯人的职责是让灯一直亮着。</p>
+            <div class="book-foot">
+              <button class="like-btn" type="button">♥ <span>1315</span></button>
+              <button class="fav-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="book-card" data-cat="悬疑">
+          <img class="book-cover" loading="lazy" src="https://images.unsplash.com/photo-1509023464722-18d996393ca8?auto=format&fit=crop&w=520&q=70" alt="99中文悬疑频道小说《无人值守》封面配图">
+          <div class="book-body">
+            <span class="cat">悬疑</span>
+            <h3>无人值守</h3>
+            <p>一座自动化货站的监控日志里，出现了不属于任何排班表的第七种签名。</p>
+            <div class="book-foot">
+              <button class="like-btn" type="button">♥ <span>1578</span></button>
+              <button class="fav-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="features" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="section-tag">EXPERIENCE</span>
+        <h2>99中文的阅读体验：把细节做进每一次翻页</h2>
+        <p>阅读是一件需要耐心的事，平台需要做的，是把干扰降到最低，把要读的内容放在最顺手的路径上。99中文围绕加载速度、排版、同步和声音四个方向持续打磨。</p>
+      </div>
+      <div class="grid grid-3">
+        <div class="card">
+          <span class="tagline">Speed</span>
+          <h3>章节预加载，翻页不等待</h3>
+          <p>99中文对章节正文做了分段传输与预加载处理，进入一本书后连续翻页几乎无停顿。弱网环境下会优先展示已缓存的当前章，再补齐后续章节，确保阅读节奏不被打断。</p>
+          <div class="meta"><span>章节预加载</span><span>0.8 秒</span></div>
+        </div>
+        <div class="card">
+          <span class="tagline">Typography</span>
+          <h3>可调排版，长读更舒服</h3>
+          <p>字号、行距、页边距、背景色与翻页方式均可自由设置，夜间与日间模式分别调校了对比度。正文段落留白经过测试，避免长段落堆叠造成的视觉疲劳。</p>
+          <div class="meta"><span>八档字号</span><span>四套主题</span></div>
+        </div>
+        <div class="card">
+          <span class="tagline">Sync</span>
+          <h3>多端同步，随时接上进度</h3>
+          <p>登录同一账号后，手机、平板、网页端的阅读进度、书签与批注会保持一致。通勤路上读到第三十七章，回到电脑前打开依旧是那一页。</p>
+          <div class="meta"><span>进度同步</span><span>书签批注</span></div>
+        </div>
+        <div class="card">
+          <span class="tagline">Offline</span>
+          <h3>离线缓存，出远门也能读</h3>
+          <p>99中文支持整章与整卷缓存，地铁、航班或信号不稳定的环境中依然可以连续阅读。缓存内容按时间清理，也会在设置中提供一键释放空间。</p>
+          <div class="meta"><span>整卷缓存</span><span>空间管理</span></div>
+        </div>
+        <div class="card">
+          <span class="tagline">Audio</span>
+          <h3>听书模式，把故事带在路上</h3>
+          <p>精选作品配备章节音频，支持变速播放、定时关闭与断点续听。适合通勤、家务和散步场景，让阅读从屏幕里走出来。</p>
+          <div class="meta"><span>变速播放</span><span>定时关闭</span></div>
+        </div>
+        <div class="card">
+          <span class="tagline">Care</span>
+          <h3>护眼模式，专注长时段阅读</h3>
+          <p>针对夜间阅读，99中文提供柔光背景与暖色调选项，并支持设定每日阅读提醒，避免连续阅读时间过久。守护阅读习惯，也守护读者本身。</p>
+          <div class="meta"><span>暖色背景</span><span>阅读提醒</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="channels">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="section-tag">CHANNELS</span>
+        <h2>内容频道与选书逻辑：让不同类型的读者各得其所</h2>
+        <p>99中文的内容频道不是简单按标签堆叠，而是结合读者停留时长、完读率和追更活跃度建立的一套选书逻辑。每个频道都有独立的编辑团队负责审稿与推荐。</p>
+      </div>
+      <div class="split">
+        <div class="prose">
+          <h3>都市频道：写寻常人的选择</h3>
+          <p>都市题材在99中文拥有稳定的读者基础。我们偏好真实生活质感的作品，主角未必强大，但每一次选择都能让读者想起身边的某个人。编辑会优先选取节奏稳健、人物关系清晰的长篇连载。</p>
+          <h3>玄幻频道：世界观先行</h3>
+          <p>玄幻频道强调世界观的完整度。修炼体系、地理格局、势力关系需要自洽，避免依靠临时设定推进情节。99中文与多位玄幻作者建立了较高的审读标准，重点看前三万字的铺垫是否扎实。</p>
+          <h3>悬疑频道：逻辑优先于反转</h3>
+          <p>悬疑作品最怕为了反转而牺牲公平。频道审稿时要求作者在关键节点埋设可回溯的线索，让读者在真相揭晓后能够重新翻回前文，找到被自己忽略的细节。</p>
+          <h3>历史与科幻频道：细节撑起想象</h3>
+          <p>历史频道注重生活史与制度细节，科幻频道关注技术设定与人物处境的关联。两者共同点在于：想象可以辽阔，但落笔要具体，读者才愿意相信。</p>
+        </div>
+        <figure>
+          <img loading="lazy" src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=900&q=70" alt="99中文内容编辑团队正在整理各频道选书清单的图书馆场景">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="news" style="background:#fff;border-top:1px solid var(--line)">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="section-tag">NEWS</span>
+        <h2>99中文近期动态</h2>
+        <p>平台更新、专题活动与作者公告，都会在这里同步。</p>
+      </div>
+      <ul class="timeline">
+        <li>
+          <span class="date">2026年11月26日</span>
+          <p>99中文“冬夜长读”专题上线，收录都市与悬疑频道共四十部完本作品，专题期间开放限时免费章节，方便读者在年末集中补完长读计划。</p>
+        </li>
+        <li>
+          <span class="date">2026年11月12日</span>
+          <p>书城搜索完成升级，新增书名、作者名与频道的联合匹配，输入关键词后结果按相关度排序，并给出可点击的频道提示，减少二次筛选操作。</p>
+        </li>
+        <li>
+          <span class="date">2026年10月29日</span>
+          <p>99中文签约作者计划公布第四季度名单，二十三位作者获得新书扶持，题材覆盖历史、科幻与都市职场，首批作品已在书城频道上线连载。</p>
+        </li>
+        <li>
+          <span class="date">2026年10月8日</span>
+          <p>阅读端新增批注导出功能，读者可将整本书的批注按章节整理为本地文件，便于做读书笔记与二次回顾。该功能在网页端与移动端同步开放。</p>
+        </li>
+        <li>
+          <span class="date">2026年9月18日</span>
+          <p>99中文与多家图书馆达成内容合作，馆内读者可通过馆藏入口直达平台书城，阅读记录与个人账号保持同步，进一步拓展公共阅读场景。</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="voices">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="section-tag">READERS</span>
+        <h2>读者与作者怎么说</h2>
+        <p>来自99中文社区的真实反馈片段，展示不同阅读场景下的使用感受。</p>
+      </div>
+      <div class="grid grid-3">
+        <div class="card">
+          <span class="tagline">读者 · 林舟</span>
+          <h3>通勤路上的固定节目</h3>
+          <p>“我每天地铁四十分钟，基本都在99中文里读连载。进度同步做得好，晚上回家换平板打开还是同一段，不用记章节。”</p>
+          <div class="meta"><span>悬疑频道</span><span>阅读两年</span></div>
+        </div>
+        <div class="card">
+          <span class="tagline">作者 · 周牧野</span>
+          <h3>后台数据看得明白</h3>
+          <p>“99中文的作者后台会显示每章的完读率和读者停留时长，能让我判断哪一段写得太拖。这种反馈对长篇连载特别有用。”</p>
+          <div class="meta"><span>历史频道</span><span>签约作者</span></div>
+        </div>
+        <div class="card">
+          <span class="tagline">读者 · 陈未</span>
+          <h3>排版确实影响坚持</h3>
+          <p>“以前读长文容易累，99中文的字号行距可以调得比较舒服，夜里用暖色背景也不刺眼。后来我把整本补完了。”</p>
+          <div class="meta"><span>都市频道</span><span>完本读者</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="section-tag">FAQ</span>
+        <h2>关于99中文的常见问题</h2>
+        <p>点击问题可展开查看解答，若仍有疑问可通过页脚入口联系客服。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">99中文是免费在线阅读平台吗？<span class="icon">＋</span></button>
+          <div class="faq-a"><p>99中文提供大量免费章节供读者阅读，部分新书与完结作品设有付费章节。平台会在章节入口明确标示价格与免费范围，读者可先试读再决定是否继续。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何在99中文找到自己想看的书？<span class="icon">＋</span></button>
+          <div class="faq-a"><p>可以通过顶部搜索框输入书名、作者或频道关键词，也可以在书城页面按都市、玄幻、悬疑、历史、科幻等频道筛选。搜索结果页会给出相关频道提示，方便进一步缩小范围。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">阅读进度会保存在哪里？<span class="icon">＋</span></button>
+          <div class="faq-a"><p>登录账号后，阅读进度、书签与批注保存在云端，与手机、平板、网页端同步。未登录状态下进度以本地缓存形式保存，登录后可合并至账号。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">99中文支持离线阅读吗？<span class="icon">＋</span></button>
+          <div class="faq-a"><p>支持。读者可在书籍详情页选择缓存已购章节或整卷内容，缓存后可在地铁、航班等无网络环境中继续阅读。缓存空间可在设置中统一管理。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何向99中文投稿或成为签约作者？<span class="icon">＋</span></button>
+          <div class="faq-a"><p>作者可在页面底部“作者投稿”入口提交作品简介与前三章样稿。编辑团队会在收到后给出反馈，通过者进入签约流程并开放作者后台。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">遇到内容或功能问题如何反馈？<span class="icon">＋</span></button>
+          <div class="faq-a"><p>页面右下角提供举报反馈入口，可选择问题类型并填写说明。平台会在工作日内处理并回复，涉及章节内容的反馈会同步给对应编辑团队复核。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="join">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2>加入99中文，开始你的下一本书</h2>
+          <p>无论是想在通勤路上读完一本悬疑，还是想把写了几年的长篇交给稳定的平台连载，99中文都准备了对应的入口。搜索一本书、收藏一个频道，或者提交你的第一份样稿。</p>
+        </div>
+        <div style="display:flex;gap:.7rem;flex-wrap:wrap">
+          <a class="btn btn-ghost" href="#books">浏览书城</a>
+          <button class="btn btn-primary" type="button" id="openSubmit" style="background:#fff;color:var(--brand-dark)">作者投稿</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="logo"><span class="mark">99</span><span>中文</span></div>
+        <p>99中文是面向中文读者的在线阅读平台，聚合都市、玄幻、悬疑、历史、科幻等类型长篇小说，提供稳定连载与正版阅读服务。</p>
+      </div>
+      <div>
+        <h4>频道导航</h4>
+        <ul>
+          <li><a href="#books">99中文书城精选</a></li>
+          <li><a href="#channels">都市与玄幻频道</a></li>
+          <li><a href="#channels">悬疑与科幻频道</a></li>
+          <li><a href="#features">在线阅读体验</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>读者服务</h4>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#news">平台动态资讯</a></li>
+          <li><a href="#voices">读者与作者反馈</a></li>
+          <li><button type="button" id="copyLink" style="background:none;border:0;padding:0;color:#c3d8de;font:inherit;cursor:pointer;text-align:left">复制本页链接</button></li>
+        </ul>
+      </div>
+      <div>
+        <h4>作者与合规</h4>
+        <ul>
+          <li><button type="button" id="reportEntry" style="background:none;border:0;padding:0;color:#c3d8de;font:inherit;cursor:pointer;text-align:left">举报与反馈</button></li>
+          <li><button type="button" id="openSubmit2" style="background:none;border:0;padding:0;color:#c3d8de;font:inherit;cursor:pointer;text-align:left">作者投稿入口</button></li>
+          <li><a href="#join">合作与版权说明</a></li>
+          <li><a href="#brand">关于99中文</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 99中文 · 保留所有权利</span>
+      <span>更新时间：2026年12月3日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="top-btn" id="topBtn" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-backdrop" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">内容</h3>
+    <div id="modalBody"></div>
+    <div class="modal-actions">
+      <button class="btn btn-ghost" type="button" id="modalClose">关闭</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  var toastTimer;
+  function showToast(msg){
+    var t=document.getElementById('toast');
+    t.textContent=msg;
+    t.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){t.classList.remove('show');},2200);
+  }
+
+  /* mobile nav */
+  var toggle=document.getElementById('navToggle');
+  var nav=document.getElementById('mainnav');
+  toggle.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded',open?'true':'false');
+    toggle.textContent=open?'✕ 关闭':'☰ 菜单';
+  });
+  nav.addEventListener('click',function(e){
+    if(e.target.tagName==='A' && window.innerWidth<=768){
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+      toggle.textContent='☰ 菜单';
+    }
+  });
+
+  /* active nav highlight */
+  var links=Array.prototype.slice.call(nav.querySelectorAll('a'));
+  var sections=links.map(function(a){return document.querySelector(a.getAttribute('href'));});
+  window.addEventListener('scroll',function(){
+    var pos=window.scrollY+120, current=-1;
+    sections.forEach(function(s,i){ if(s && s.offsetTop<=pos) current=i; });
+    links.forEach(function(a,i){ a.classList.toggle('active',i===current); });
+    document.getElementById('topBtn').classList.toggle('show',window.scrollY>420);
+  },{passive:true});
+
+  /* search filter */
+  var input=document.getElementById('siteSearch');
+  var note=document.getElementById('resultNote');
+  var cards=Array.prototype.slice.call(document.querySelectorAll('#bookGrid .book-card'));
+  function runSearch(){
+    var q=(input.value||'').trim().toLowerCase();
+    if(!q){ note.style.display='block'; note.textContent='请输入书名关键词或频道名称，例如“悬疑”“星海”。'; return; }
+    var hits=0;
+    cards.forEach(function(c){
+      var text=(c.textContent||'').toLowerCase();
+      var match=text.indexOf(q)>-1;
+      c.style.display=match?'':'none';
+      if(match) hits++;
+    });
+    note.style.display='block';
+    note.textContent=hits>0?('在99中文书城找到 '+hits+' 本与“'+q+'”相关的作品，已为你筛选显示。'):('暂未找到与“'+q+'”直接匹配的作品，可尝试“都市”“玄幻”“悬疑”“历史”“科幻”等频道关键词。');
+  }
+  document.getElementById('searchBtn').addEventListener('click',runSearch);
+  input.addEventListener('keydown',function(e){ if(e.key==='Enter'){e.preventDefault();runSearch();} });
+  input.addEventListener('input',function(){ if(!input.value.trim()){cards.forEach(function(c){c.style.display='';});note.style.display='none';} });
+
+  /* channel filter */
+  var chips=Array.prototype.slice.call(document.querySelectorAll('#filterRow .chip'));
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('active');});
+      chip.classList.add('active');
+      var f=chip.getAttribute('data-filter');
+      var shown=0;
+      cards.forEach(function(c){
+        var ok=(f==='all'||c.getAttribute('data-cat')===f);
+        c.style.display=ok?'':'none';
+        if(ok) shown++;
+      });
+      note.style.display='block';
+      note.textContent='已筛选 '+chip.textContent+' 频道，共 '+shown+' 部作品。';
+    });
+  });
+
+  /* like + fav */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var num=btn.querySelector('span');
+      var n=parseInt(num.textContent,10);
+      if(btn.classList.toggle('liked')){
+        num.textContent=n+1;
+        showToast('已为这本99中文作品点亮喜欢');
+      }else{
+        num.textContent=n-1;
+      }
+    });
+  });
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      if(btn.classList.toggle('faved')){
+        btn.textContent='已收藏';
+        showToast('已加入99中文书架');
+      }else{
+        btn.textContent='收藏';
+        showToast('已从书架移除');
+      }
+    });
+  });
+
+  /* FAQ */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click',function(){
+      var item=q.parentElement;
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  /* modal helpers */
+  var modal=document.getElementById('modal');
+  var modalTitle=document.getElementById('modalTitle');
+  var modalBody=document.getElementById('modalBody');
+  function openModal(title,html){
+    modalTitle.textContent=title;
+    modalBody.innerHTML=html;
+    modal.classList.add('show');
+    document.getElementById('modalClose').focus();
+  }
+  function closeModal(){ modal.classList.remove('show'); }
+  document.getElementById('modalClose').addEventListener('click',closeModal);
+  modal.addEventListener('click',function(e){ if(e.target===modal) closeModal(); });
+  document.addEventListener('keydown',function(e){ if(e.key==='Escape') closeModal(); });
+
+  /* submit */
+  function submitModal(){
+    openModal('99中文作者投稿入口',
+      '<p>欢迎将你的长篇作品提交至99中文。请填写基本信息，编辑团队会在三个工作日内反馈。</p>'+
+      '<label for="sTitle">作品名称</label><input id="sTitle" type="text" placeholder="例如：长街灯火">'+
+      '<label for="sCat">频道类型</label><input id="sCat" type="text" placeholder="都市 / 玄幻 / 悬疑 / 历史 / 科幻">'+
+      '<label for="sDesc">作品简介与更新计划</label><textarea id="sDesc" rows="3" placeholder="用一段话说明故事主线与预计更新节奏"></textarea>'+
+      '<div class="modal-actions" style="margin-top:1rem"><button class="btn btn-primary" type="button" id="doSubmit">提交投稿</button></div>');
+    document.getElementById('doSubmit').addEventListener('click',function(){
+      closeModal();
+      showToast('投稿已提交，99中文编辑部将尽快与你联系');
+    });
+  }
+  document.getElementById('openSubmit').addEventListener('click',submitModal);
+  document.getElementById('openSubmit2').addEventListener('click',submitModal);
+
+  /* report */
+  document.getElementById('reportEntry').addEventListener('click',function(){
+    openModal('举报与反馈',
+      '<p>如遇到章节内容错误、功能异常或不当信息，请选择类型并说明情况。</p>'+
+      '<label for="rType">问题类型</label><input id="rType" type="text" placeholder="内容错误 / 功能异常 / 其他">'+
+      '<label for="rDesc">具体情况</label><textarea id="rDesc" rows="3" placeholder="请描述出现问题的书名、章节或页面"></textarea>'+
+      '<div class="modal-actions" style="margin-top:1rem"><button class="btn btn-primary" type="button" id="doReport">提交反馈</button></div>');
+    document.getElementById('doReport').addEventListener('click',function(){
+      closeModal();
+      showToast('反馈已收到，感谢你帮助99中文变得更好');
+    });
+  });
+
+  /* copy link */
+  document.getElementById('copyLink').addEventListener('click',function(){
+    var url=window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){showToast('本页链接已复制到剪贴板');},function(){showToast('复制失败，请手动复制地址栏链接');});
+    }else{
+      var ta=document.createElement('textarea');
+      ta.value=url;document.body.appendChild(ta);ta.select();
+      try{document.execCommand('copy');showToast('本页链接已复制到剪贴板');}catch(err){showToast('复制失败，请手动复制地址栏链接');}
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* back to top */
+  document.getElementById('topBtn').addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
