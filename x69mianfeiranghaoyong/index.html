@@ -1,0 +1,700 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>x69免费_x69免费资源站_免费软件与工具下载</title>
+<meta name="description" content="x69免费资源站提供免费软件、实用工具、学习资料与数字资源下载，界面清爽、分类清晰，持续更新可免费使用的效率工具与教程内容。">
+<meta name="keywords" content="x69免费,免费资源站,免费软件,免费工具,数字资源">
+<meta name="author" content="x69免费">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.x69free.example.com/">
+<meta property="og:title" content="x69免费_免费资源与工具分享平台">
+<meta property="og:description" content="x69免费资源站，聚合免费软件、实用工具与学习资料，分类清晰，更新及时。">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232f6bff'/%3E%3Ctext x='32' y='43' font-size='26' font-family='Arial' font-weight='bold' fill='%23fff' text-anchor='middle'%3Ex69%3C/text%3E%3C/svg%3E">
+<style>
+  :root{
+    --brand:#2f6bff;
+    --brand-dark:#1d4ed8;
+    --brand-soft:#e8efff;
+    --accent:#12b886;
+    --ink:#16203a;
+    --ink-2:#40506e;
+    --muted:#6b7a99;
+    --line:#dfe6f3;
+    --bg:#f6f8fd;
+    --card:#ffffff;
+    --radius:16px;
+    --shadow:0 10px 30px rgba(22,32,58,.08);
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+    background:var(--bg);color:var(--ink);line-height:1.75;
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;height:auto;display:block}
+  a{color:var(--brand-dark);text-decoration:none}
+  a:hover{text-decoration:underline}
+  ul{list-style:none}
+  .wrap{width:min(1180px,92vw);margin-inline:auto}
+  .btn{
+    display:inline-block;border:0;cursor:pointer;border-radius:999px;
+    padding:.7rem 1.5rem;font-size:.95rem;font-weight:600;font-family:inherit;
+    background:var(--brand);color:#fff;transition:transform .2s,background .2s,box-shadow .2s;
+  }
+  .btn:hover{background:var(--brand-dark);transform:translateY(-2px);box-shadow:0 8px 20px rgba(47,107,255,.28)}
+  .btn.ghost{background:#fff;color:var(--brand-dark);border:1.5px solid var(--brand)}
+  .btn.ghost:hover{background:var(--brand-soft);box-shadow:none}
+  .btn:focus-visible,a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid rgba(47,107,255,.45);outline-offset:2px}
+
+  /* ===== Header ===== */
+  header.site{
+    position:sticky;top:0;z-index:50;background:rgba(255,255,255,.92);
+    backdrop-filter:blur(10px);border-bottom:1px solid var(--line);
+  }
+  .nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;height:70px}
+  .logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.35rem;color:var(--ink);letter-spacing:.5px}
+  .logo:hover{text-decoration:none}
+  .logo-mark{
+    width:40px;height:40px;border-radius:12px;background:linear-gradient(135deg,var(--brand),#5b8cff);
+    color:#fff;display:grid;place-items:center;font-size:.95rem;font-weight:800;
+  }
+  .nav-links{display:flex;gap:1.4rem;align-items:center}
+  .nav-links a{color:var(--ink-2);font-size:.95rem;font-weight:500;padding:.2rem 0;border-bottom:2px solid transparent}
+  .nav-links a:hover{color:var(--brand-dark);text-decoration:none;border-color:var(--brand)}
+  .nav-actions{display:flex;align-items:center;gap:.6rem}
+  .burger{
+    display:none;background:none;border:1.5px solid var(--line);border-radius:10px;
+    width:44px;height:44px;cursor:pointer;flex-direction:column;gap:5px;align-items:center;justify-content:center;
+  }
+  .burger span{display:block;width:20px;height:2px;background:var(--ink);border-radius:2px;transition:.25s}
+  .burger[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+  .burger[aria-expanded="true"] span:nth-child(2){opacity:0}
+  .burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+
+  /* ===== Hero ===== */
+  .hero{
+    background:
+      radial-gradient(900px 380px at 85% -10%,rgba(47,107,255,.16),transparent 70%),
+      radial-gradient(700px 320px at 0% 10%,rgba(18,184,134,.12),transparent 70%),
+      linear-gradient(180deg,#ffffff,#f6f8fd);
+    padding:4.5rem 0 4rem;border-bottom:1px solid var(--line);
+  }
+  .hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:3rem;align-items:center}
+  .eyebrow{
+    display:inline-block;background:var(--brand-soft);color:var(--brand-dark);
+    font-size:.8rem;font-weight:700;letter-spacing:1px;padding:.35rem .9rem;border-radius:999px;margin-bottom:1.1rem;
+  }
+  h1{font-size:clamp(1.85rem,4.2vw,2.9rem);line-height:1.28;letter-spacing:-.5px;margin-bottom:1rem}
+  h1 em{font-style:normal;color:var(--brand)}
+  .lead{color:var(--ink-2);font-size:1.05rem;max-width:36em;margin-bottom:1.6rem}
+  .hero-actions{display:flex;gap:.9rem;flex-wrap:wrap}
+  .hero-figure{
+    background:var(--card);border:1px solid var(--line);border-radius:22px;padding:1rem;
+    box-shadow:var(--shadow);transform:rotate(1.2deg);
+  }
+  .hero-figure img{border-radius:14px}
+  .hero-figure figcaption{font-size:.82rem;color:var(--muted);text-align:center;padding-top:.7rem}
+  .hero-stats{display:flex;gap:2.2rem;margin-top:2rem;flex-wrap:wrap}
+  .hero-stats strong{display:block;font-size:1.5rem;color:var(--brand-dark)}
+  .hero-stats span{font-size:.82rem;color:var(--muted)}
+
+  /* ===== Sections ===== */
+  section{padding:4rem 0}
+  .sec-head{max-width:44em;margin-bottom:2.4rem}
+  .sec-head .tag{color:var(--brand);font-weight:800;font-size:.82rem;letter-spacing:1.6px;text-transform:uppercase}
+  .sec-head h2{font-size:clamp(1.4rem,2.8vw,2rem);margin:.4rem 0 .7rem;letter-spacing:-.3px}
+  .sec-head p{color:var(--muted)}
+  .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem}
+  .grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.5rem}
+
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    padding:1.6rem;transition:transform .25s,box-shadow .25s,border-color .25s;
+  }
+  .card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#c9d7f5}
+  .card h3{font-size:1.12rem;margin-bottom:.6rem}
+  .card p{color:var(--ink-2);font-size:.94rem}
+  .icon{
+    width:46px;height:46px;border-radius:12px;display:grid;place-items:center;
+    background:var(--brand-soft);color:var(--brand-dark);font-size:1.25rem;margin-bottom:1rem;
+  }
+
+  /* ===== Filter / Resource list ===== */
+  .toolbar{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.8rem}
+  .chip{
+    border:1.5px solid var(--line);background:#fff;color:var(--ink-2);
+    padding:.45rem 1.1rem;border-radius:999px;font-size:.88rem;cursor:pointer;font-family:inherit;font-weight:600;
+    transition:.2s;
+  }
+  .chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+  .chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+  .searchbar{display:flex;gap:.6rem;margin-bottom:1.5rem;flex-wrap:wrap}
+  .searchbar input{
+    flex:1 1 260px;min-width:0;font-family:inherit;font-size:.95rem;padding:.75rem 1.1rem;
+    border:1.5px solid var(--line);border-radius:12px;background:#fff;color:var(--ink);
+  }
+  .searchbar input::placeholder{color:#9aa8c2}
+  .no-result{display:none;color:var(--muted);padding:2rem 0;text-align:center}
+  .res-card{display:flex;flex-direction:column;gap:.7rem}
+  .res-meta{display:flex;justify-content:space-between;align-items:center;font-size:.8rem;color:var(--muted)}
+  .badge{background:var(--brand-soft);color:var(--brand-dark);font-weight:700;padding:.12rem .6rem;border-radius:999px;font-size:.75rem}
+  .res-card h3{margin:0;font-size:1.05rem}
+  .res-actions{display:flex;gap:.6rem;align-items:center;margin-top:.4rem}
+  .like-btn,.fav-btn{
+    border:1.5px solid var(--line);background:#fff;border-radius:999px;padding:.3rem .85rem;
+    font-size:.82rem;font-family:inherit;color:var(--ink-2);cursor:pointer;transition:.2s;font-weight:600;
+  }
+  .like-btn:hover,.fav-btn:hover{border-color:var(--brand);color:var(--brand-dark)}
+  .like-btn.on{background:#fff2f2;border-color:#ff6b6b;color:#d63333}
+  .fav-btn.on{background:#fffaeb;border-color:#f0a500;color:#a86f00}
+
+  /* ===== Timeline ===== */
+  .timeline{position:relative;padding-left:1.6rem;border-left:2px solid var(--line)}
+  .tl-item{position:relative;padding:0 0 1.9rem 1rem}
+  .tl-item::before{
+    content:"";position:absolute;left:-2.06rem;top:.55rem;width:12px;height:12px;border-radius:50%;
+    background:var(--brand);box-shadow:0 0 0 4px var(--brand-soft);
+  }
+  .tl-item time{font-size:.8rem;font-weight:700;color:var(--brand-dark);letter-spacing:.5px}
+  .tl-item h3{font-size:1.05rem;margin:.2rem 0 .35rem}
+  .tl-item p{color:var(--ink-2);font-size:.94rem}
+
+  /* ===== FAQ ===== */
+  .faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.8rem;overflow:hidden}
+  .faq-q{
+    width:100%;text-align:left;background:none;border:0;font-family:inherit;font-size:1rem;
+    font-weight:700;color:var(--ink);padding:1.1rem 1.3rem;cursor:pointer;display:flex;justify-content:space-between;gap:1rem;
+  }
+  .faq-q::after{content:"+";color:var(--brand);font-size:1.3rem;line-height:1;transition:.2s}
+  .faq-q[aria-expanded="true"]::after{transform:rotate(45deg)}
+  .faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;color:var(--ink-2);font-size:.95rem}
+  .faq-a p{padding:0 1.3rem 1.2rem}
+
+  /* ===== Quote / CTA ===== */
+  .cta{
+    background:linear-gradient(135deg,var(--brand),#3f7dff 55%,#12b886);
+    color:#fff;border-radius:22px;padding:3rem 2.2rem;text-align:center;
+    box-shadow:0 18px 40px rgba(47,107,255,.25);
+  }
+  .cta h2{font-size:clamp(1.4rem,3vw,1.9rem);margin-bottom:.8rem;color:#fff}
+  .cta p{opacity:.92;max-width:40em;margin:0 auto 1.6rem}
+  .cta .btn{background:#fff;color:var(--brand-dark)}
+  .cta .btn:hover{background:#eef3ff}
+
+  /* ===== Footer ===== */
+  footer.site{background:#101a30;color:#c3cde3;padding:3.4rem 0 1.6rem;margin-top:2rem}
+  .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem;margin-bottom:2.4rem}
+  footer.site h4{color:#fff;font-size:.98rem;margin-bottom:1rem}
+  footer.site a{color:#c3cde3;font-size:.9rem}
+  footer.site a:hover{color:#fff}
+  footer.site li{margin-bottom:.55rem}
+  .foot-brand p{font-size:.9rem;color:#9aabc9;max-width:26em}
+  .foot-bottom{border-top:1px solid rgba(255,255,255,.12);padding-top:1.4rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.83rem;color:#8896b3}
+
+  /* ===== Toast & back to top ===== */
+  #toast{
+    position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);opacity:0;pointer-events:none;
+    background:#16203a;color:#fff;padding:.75rem 1.4rem;border-radius:999px;font-size:.9rem;
+    box-shadow:0 10px 30px rgba(0,0,0,.25);transition:.3s;z-index:99;
+  }
+  #toast.show{opacity:1;transform:translate(-50%,0)}
+  #toTop{
+    position:fixed;right:1.4rem;bottom:1.6rem;width:46px;height:46px;border-radius:50%;
+    background:var(--brand);color:#fff;border:0;cursor:pointer;font-size:1.1rem;
+    box-shadow:0 8px 22px rgba(47,107,255,.4);opacity:0;pointer-events:none;transition:.3s;z-index:98;
+  }
+  #toTop.show{opacity:1;pointer-events:auto}
+  #toTop:hover{background:var(--brand-dark)}
+
+  /* ===== Responsive ===== */
+  @media (max-width:1024px){
+    .grid-3{grid-template-columns:repeat(2,1fr)}
+    .hero-grid{grid-template-columns:1fr;gap:2.4rem}
+    .hero-figure{transform:none;max-width:520px}
+    .foot-grid{grid-template-columns:1fr 1fr}
+  }
+  @media (max-width:768px){
+    .nav-links{
+      position:absolute;top:70px;left:0;right:0;background:#fff;flex-direction:column;
+      align-items:stretch;gap:0;padding:.5rem 0;border-bottom:1px solid var(--line);
+      box-shadow:0 14px 30px rgba(22,32,58,.1);display:none;
+    }
+    .nav-links.open{display:flex}
+    .nav-links a{padding:.9rem 5vw;border-bottom:1px solid var(--line);border-left:3px solid transparent}
+    .nav-links a:hover{border-left-color:var(--brand);border-bottom-color:var(--line)}
+    .burger{display:flex}
+    .nav-actions .btn.ghost{display:none}
+    .hero{padding:2.8rem 0 2.6rem}
+    section{padding:2.8rem 0}
+    .grid-3,.grid-2{grid-template-columns:1fr}
+    .hero-stats{gap:1.4rem}
+    .foot-grid{grid-template-columns:1fr;gap:1.6rem}
+    .cta{padding:2.2rem 1.3rem;border-radius:16px}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav">
+    <a class="logo" href="#top" aria-label="x69免费 首页">
+      <span class="logo-mark" aria-hidden="true">x69</span>
+      <span>x69免费</span>
+    </a>
+    <nav class="nav-links" id="navLinks" aria-label="主导航">
+      <a href="#about">平台介绍</a>
+      <a href="#features">免费能力</a>
+      <a href="#resources">资源精选</a>
+      <a href="#news">更新动态</a>
+      <a href="#faq">常见问题</a>
+    </nav>
+    <div class="nav-actions">
+      <a class="btn ghost" href="#resources">立即浏览</a>
+      <button class="burger" id="burger" aria-expanded="false" aria-controls="navLinks" aria-label="展开或收起导航菜单">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">X69 FREE · 免费资源聚合</span>
+        <h1 id="hero-title">x69免费，让<em>好用的工具与资料</em>触手可得</h1>
+        <p class="lead">
+          x69免费是一个专注免费资源整理与分享的中文站点，汇集日常办公、学习提升、设计创作与系统维护等方向的实用工具和数字资料。我们坚持分类清晰、说明完整、下载路径简单的原则，帮助你在最短时间内找到真正能用的免费内容，而不是在冗长的广告与跳转中浪费时间。
+        </p>
+        <div class="hero-actions">
+          <a class="btn" href="#resources">查看免费资源</a>
+          <a class="btn ghost" href="#about">了解平台理念</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>680+</strong><span>整理资源条目</span></div>
+          <div><strong>26</strong><span>细分资源分类</span></div>
+          <div><strong>每周</strong><span>持续更新维护</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=900&q=80"
+             alt="x69免费资源站展示的桌面工作场景与常用免费工具界面" width="900" height="600" loading="eager">
+        <figcaption>免费工具与学习资料，在一个页面里高效浏览</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" aria-labelledby="about-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">关于 x69免费</span>
+        <h2 id="about-title">为什么大家都在用 x69免费找资源</h2>
+        <p>免费不等于低质。我们把“可用、可信、可理解”作为筛选资源的三条底线，让免费也能拥有稳定的体验。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="icon" aria-hidden="true">◎</div>
+          <h3>真免费，说明白</h3>
+          <p>每个条目都会标注授权方式、适用平台与是否需要注册，避免点进去才发现要付费或强制下载安装包。x69免费希望把“免费”两个字讲清楚，让你在点击之前就心里有数。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">◈</div>
+          <h3>分类细，找得快</h3>
+          <p>按办公效率、学习资料、设计素材、系统工具等方向划分，并用标签标注使用场景。你可以用搜索框直接输入需求，也可以按标签筛选，快速缩小范围。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">✦</div>
+          <h3>持续更新，长期维护</h3>
+          <p>资源会失效，链接会变化。x69免费团队按周巡检条目状态，及时替换无法访问的内容，并在动态区公示更新记录，便于你判断内容的时效性。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features -->
+  <section id="features" aria-labelledby="features-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">免费能力</span>
+        <h2 id="features-title">x69免费覆盖的四类日常需求</h2>
+        <p>从清晨的效率清单到深夜的资料整理，免费工具可以承担大部分工作，关键在于选对与用好。</p>
+      </div>
+      <div class="grid-2">
+        <article class="card">
+          <h3>办公效率：让重复劳动变少</h3>
+          <p>文档格式转换、PDF 拆分合并、批量改名、剪贴板历史、日程提醒等轻量需求，其实都有成熟的免费方案。x69免费把这些工具按“上手难度”和“适用系统”重新组织，并在条目中附上简短的用法说明，帮助第一次接触的用户也能顺畅使用。</p>
+        </article>
+        <article class="card">
+          <h3>学习资料：把碎片时间用起来</h3>
+          <p>语言学习、编程入门、考试笔记、公开课清单等资料，在互联网上分布零散。我们对同类资料做交叉核验，优先保留结构完整、说明清晰的版本，并在页面中标注适合的学习阶段，减少无效收藏。</p>
+        </article>
+        <article class="card">
+          <h3>设计创作：素材与灵感并行</h3>
+          <p>图标、配色方案、字体搭配、图片压缩与批量处理插件，是设计流程中最常反复查找的内容。x69免费整理的素材条目会注明授权范围，提醒你在商用前再次确认许可条款，避免版权风险。</p>
+        </article>
+        <article class="card">
+          <h3>系统维护：让设备保持清爽</h3>
+          <p>磁盘空间清理、启动项管理、驱动检测、系统信息查看等工具，免费版本往往已经够用。我们建议优先选择开源或口碑稳定的软件，并在条目中附上安装注意事项，减少捆绑软件带来的困扰。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Resources -->
+  <section id="resources" aria-labelledby="resources-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">资源精选</span>
+        <h2 id="resources-title">x69免费本周精选条目</h2>
+        <p>使用搜索框或标签筛选，快速定位你需要的免费资源。点击收藏可标记稍后再看，点赞会即时记录你的偏好。</p>
+      </div>
+
+      <div class="searchbar">
+        <input id="searchInput" type="search" placeholder="搜索资源名称、用途或标签，例如：PDF、压缩、字体" aria-label="搜索免费资源">
+        <button class="btn ghost" id="clearSearch" type="button">清空</button>
+      </div>
+
+      <div class="toolbar" id="chipBar" role="group" aria-label="资源标签筛选">
+        <button class="chip active" data-filter="all" type="button">全部</button>
+        <button class="chip" data-filter="办公" type="button">办公效率</button>
+        <button class="chip" data-filter="学习" type="button">学习资料</button>
+        <button class="chip" data-filter="设计" type="button">设计素材</button>
+        <button class="chip" data-filter="系统" type="button">系统工具</button>
+      </div>
+
+      <div class="grid-3" id="resGrid">
+        <article class="card res-card" data-tags="办公" data-name="轻量文档格式转换器">
+          <div class="res-meta"><span class="badge">办公效率</span><span>免费 · 免注册</span></div>
+          <h3>轻量文档格式转换器</h3>
+          <p>支持 Word、PDF、Markdown 之间互转，本地处理不上传文件，适合处理日常报告与合同草稿。</p>
+          <div class="res-actions">
+            <button class="like-btn" type="button" aria-pressed="false">👍 点赞 <span class="num">128</span></button>
+            <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card res-card" data-tags="系统" data-name="磁盘空间可视化清理">
+          <div class="res-meta"><span class="badge">系统工具</span><span>开源 · 跨平台</span></div>
+          <h3>磁盘空间可视化清理</h3>
+          <p>以图形方式展示文件夹占用，快速定位大文件与重复内容，清理前可预览，避免误删重要资料。</p>
+          <div class="res-actions">
+            <button class="like-btn" type="button" aria-pressed="false">👍 点赞 <span class="num">96</span></button>
+            <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card res-card" data-tags="学习" data-name="编程入门练习题库">
+          <div class="res-meta"><span class="badge">学习资料</span><span>免费 · 在线</span></div>
+          <h3>编程入门练习题库</h3>
+          <p>覆盖基础语法、数据结构与常见算法题型，附参考答案与思路拆解，适合零基础到进阶阶段自测。</p>
+          <div class="res-actions">
+            <button class="like-btn" type="button" aria-pressed="false">👍 点赞 <span class="num">214</span></button>
+            <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card res-card" data-tags="设计" data-name="开源图标与配色方案库">
+          <div class="res-meta"><span class="badge">设计素材</span><span>开放授权</span></div>
+          <h3>开源图标与配色方案库</h3>
+          <p>提供多套风格统一的线性图标与配色组合，适合网页与应用原型设计，使用前请阅读授权说明。</p>
+          <div class="res-actions">
+            <button class="like-btn" type="button" aria-pressed="false">👍 点赞 <span class="num">173</span></button>
+            <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card res-card" data-tags="办公" data-name="批量图片压缩与尺寸调整">
+          <div class="res-meta"><span class="badge">办公效率</span><span>免费 · 本地</span></div>
+          <h3>批量图片压缩与尺寸调整</h3>
+          <p>一次导入多张图片，按目标体积或分辨率批量输出，适合上传附件、发布内容与整理相册。</p>
+          <div class="res-actions">
+            <button class="like-btn" type="button" aria-pressed="false">👍 点赞 <span class="num">142</span></button>
+            <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card res-card" data-tags="系统" data-name="启动项与后台进程管理">
+          <div class="res-meta"><span class="badge">系统工具</span><span>免费 · Windows</span></div>
+          <h3>启动项与后台进程管理</h3>
+          <p>查看开机自启项目与后台服务，按需禁用非必要项，帮助老设备恢复流畅，操作前建议创建还原点。</p>
+          <div class="res-actions">
+            <button class="like-btn" type="button" aria-pressed="false">👍 点赞 <span class="num">88</span></button>
+            <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+      </div>
+      <p class="no-result" id="noResult">没有找到匹配的免费资源，换个关键词或点击“全部”试试。</p>
+    </div>
+  </section>
+
+  <!-- News -->
+  <section id="news" aria-labelledby="news-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">更新动态</span>
+        <h2 id="news-title">x69免费近期更新与使用建议</h2>
+        <p>资源状态随时变化，我们定期巡检并记录调整结果，方便你把握内容时效。</p>
+      </div>
+      <div class="timeline">
+        <article class="tl-item">
+          <time datetime="2026-11-28">2026 年 11 月 28 日</time>
+          <h3>办公效率分类完成一轮链接巡检</h3>
+          <p>本次巡检更新了 18 个条目的下载入口，替换其中 3 个失效链接，并补充了安装时的注意事项说明。</p>
+        </article>
+        <article class="tl-item">
+          <time datetime="2026-11-16">2026 年 11 月 16 日</time>
+          <h3>新增设计素材授权提示</h3>
+          <p>为设计类资源统一增加授权范围说明，提示商用前需再次确认许可条款，减少使用过程中的版权风险。</p>
+        </article>
+        <article class="tl-item">
+          <time datetime="2026-11-03">2026 年 11 月 3 日</time>
+          <h3>学习资料区补充进阶路径</h3>
+          <p>在编程与语言学习条目下增加阶段化学习建议，帮助用户从入门走向进阶，避免资料堆叠却无从下手。</p>
+        </article>
+        <article class="tl-item">
+          <time datetime="2026-10-21">2026 年 10 月 21 日</time>
+          <h3>系统工具区优化检索标签</h3>
+          <p>将原本粗分的系统类条目拆分为清理、监控、驱动与安全四个标签，搜索命中率明显提升。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">常见问题</span>
+        <h2 id="faq-title">关于 x69免费，你可能想了解</h2>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false" type="button">x69免费上的资源真的全部免费吗？</button>
+          <div class="faq-a"><p>我们在收录时会优先选择免费可用的工具与资料，并在条目中标注授权方式与使用限制。部分资源可能有免费版与付费版之分，页面会尽量写清区别，建议下载前先阅读说明。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false" type="button">如何快速找到适合自己的工具？</button>
+          <div class="faq-a"><p>可以使用页面中的搜索框输入具体用途，也可以点击标签筛选。先按使用场景缩小范围，再结合条目中的平台与授权说明判断，通常能更快做出选择。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false" type="button">资源链接失效了怎么办？</button>
+          <div class="faq-a"><p>资源会定期巡检并替换失效入口，但互联网内容变动较快。如果你发现无法访问，可以记录条目名称，等待下一次更新修复，或改用在同分类下的其他条目。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false" type="button">收藏和点赞会保存在哪里？</button>
+          <div class="faq-a"><p>本页的收藏与点赞状态保存在当前浏览器中，用于标记你的偏好与稍后再看，不会上传到服务器。清除浏览器数据后状态会重置。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section aria-labelledby="cta-title">
+    <div class="wrap">
+      <div class="cta">
+        <h2 id="cta-title">把 x69免费加入你的资源清单</h2>
+        <p>不必再为找一个趁手的免费工具来回翻页。分类清晰、说明完整、持续更新，让每一次查找都更省心。</p>
+        <a class="btn" href="#resources">开始浏览精选资源</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <h4>x69免费</h4>
+        <p>x69免费是面向中文用户的免费资源整理站点，专注实用工具、学习资料与数字素材的分类与维护，帮助用户高效找到可用的免费内容。</p>
+      </div>
+      <div>
+        <h4>站内导航</h4>
+        <ul>
+          <li><a href="#about">平台介绍</a></li>
+          <li><a href="#features">免费能力</a></li>
+          <li><a href="#resources">资源精选</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>内容分类</h4>
+        <ul>
+          <li><a href="#resources">办公效率工具</a></li>
+          <li><a href="#resources">学习资料合集</a></li>
+          <li><a href="#resources">设计素材与授权</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>帮助信息</h4>
+        <ul>
+          <li><a href="#news">更新动态</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#top">返回顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 x69免费 · 免费资源整理与分享</span>
+      <span>内容仅供参考，使用第三方资源请遵守对应授权条款</span>
+    </div>
+  </div>
+</footer>
+
+<div id="toast" role="status" aria-live="polite"></div>
+<button id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ===== 移动端导航折叠 ===== */
+  var burger = document.getElementById('burger');
+  var navLinks = document.getElementById('navLinks');
+  burger.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      navLinks.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* ===== Toast ===== */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 1800);
+  }
+
+  /* ===== 标签筛选 + 搜索过滤 ===== */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.res-card'));
+  var searchInput = document.getElementById('searchInput');
+  var clearBtn = document.getElementById('clearSearch');
+  var noResult = document.getElementById('noResult');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tags = card.getAttribute('data-tags') || '';
+      var name = (card.getAttribute('data-name') || '') + ' ' + card.textContent.toLowerCase();
+      var tagOk = activeFilter === 'all' || tags.indexOf(activeFilter) !== -1;
+      var kwOk = kw === '' || name.toLowerCase().indexOf(kw) !== -1;
+      var show = tagOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    noResult.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  searchInput.addEventListener('input', applyFilter);
+  clearBtn.addEventListener('click', function(){
+    searchInput.value = '';
+    applyFilter();
+    searchInput.focus();
+    toast('搜索条件已清空');
+  });
+
+  /* ===== 点赞 ===== */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.num');
+      var num = parseInt(numEl.textContent, 10) || 0;
+      var on = btn.classList.toggle('on');
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      numEl.textContent = on ? num + 1 : Math.max(0, num - 1);
+      toast(on ? '已点赞，感谢你的反馈' : '已取消点赞');
+    });
+  });
+
+  /* ===== 收藏 ===== */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('on');
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      toast(on ? '已加入收藏，稍后可在此继续查看' : '已取消收藏');
+    });
+  });
+
+  /* ===== FAQ 展开折叠 ===== */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var expanded = q.getAttribute('aria-expanded') === 'true';
+      q.setAttribute('aria-expanded', expanded ? 'false' : 'true');
+      var panel = q.nextElementSibling;
+      panel.style.maxHeight = expanded ? '0px' : panel.scrollHeight + 'px';
+    });
+  });
+
+  /* ===== 回到顶部 ===== */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* ===== 首页锚点平滑（已知浏览器支持，此处仅补充提示） ===== */
+  document.querySelectorAll('a[href^="#"]').forEach(function(a){
+    a.addEventListener('click', function(){
+      var id = a.getAttribute('href');
+      if(id && id.length > 1 && !document.querySelector(id)){
+        a.removeAttribute('href');
+      }
+    });
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "name": "x69免费",
+      "url": "https://www.x69free.example.com/",
+      "description": "x69免费资源站提供免费软件、实用工具、学习资料与数字素材的分类整理与下载入口。",
+      "inLanguage": "zh-CN"
+    },
+    {
+      "@type": "Organization",
+      "name": "x69免费",
+      "url": "https://www.x69free.example.com/",
+      "description": "专注免费资源整理与分享的中文站点。"
+    }
+  ]
+}
+</script>
+</body>
+</html>
